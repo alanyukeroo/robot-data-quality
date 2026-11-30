@@ -1,0 +1,12 @@
+{
+  "episodes": 50,
+  "kept": 50,
+  "drop_reasons": {},
+  "episodes_with_retries": 0,
+  "mined_clips": 2,
+  "flagged_for_review": [
+    30,
+    44
+  ],
+  "seconds": 34.6
+}

@@ -1,0 +1,57 @@
+{
+  "source": "file-000.mp4",
+  "frames": 20000,
+  "source_mb": 143.7,
+  "results": [
+    {
+      "job": "decode CPU",
+      "seconds": 6.61,
+      "fps": 3025
+    },
+    {
+      "job": "decode NVDEC (GPU)",
+      "seconds": 4.27,
+      "fps": 4682
+    },
+    {
+      "job": "libx264 (CPU)",
+      "seconds": 20.47,
+      "fps": 977,
+      "size_mb": 32.7,
+      "vs_source": "23%",
+      "ssim": 0.9839
+    },
+    {
+      "job": "libx265 (CPU)",
+      "seconds": 45.14,
+      "fps": 443,
+      "size_mb": 10.0,
+      "vs_source": "7%",
+      "ssim": 0.976
+    },
+    {
+      "job": "h264_nvenc (GPU)",
+      "seconds": 7.13,
+      "fps": 2806,
+      "size_mb": 104.3,
+      "vs_source": "73%",
+      "ssim": 0.991
+    },
+    {
+      "job": "hevc_nvenc (GPU)",
+      "seconds": 7.43,
+      "fps": 2692,
+      "size_mb": 39.6,
+      "vs_source": "28%",
+      "ssim": 0.987
+    },
+    {
+      "job": "av1_nvenc (GPU)",
+      "seconds": 7.04,
+      "fps": 2841,
+      "size_mb": 51.2,
+      "vs_source": "36%",
+      "ssim": 0.9888
+    }
+  ]
+}
